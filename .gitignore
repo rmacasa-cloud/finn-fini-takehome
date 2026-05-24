@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Project-specific
+data/chroma/
+*.log
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
